@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Your Clinic | Excellence in Clinical Dentistry</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "inverse-surface": "#2d3133",
+                        "on-primary-container": "#f3f7ff",
+                        "on-tertiary-container": "#f9f6ff",
+                        "surface-dim": "#d8dadc",
+                        "surface-container": "#eceef0",
+                        "on-tertiary-fixed": "#070a61",
+                        "secondary-container": "#7af7e5",
+                        "outline": "#707881",
+                        "primary": "#005d90",
+                        "surface": "#f7f9fb",
+                        "on-secondary-container": "#007166",
+                        "tertiary-container": "#646aba",
+                        "tertiary": "#4c51a0",
+                        "surface-bright": "#f7f9fb",
+                        "surface-variant": "#e0e3e5",
+                        "on-tertiary": "#ffffff",
+                        "on-surface": "#191c1e",
+                        "on-primary-fixed": "#001d32",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary-fixed-variant": "#393e8c",
+                        "primary-fixed-dim": "#94ccff",
+                        "inverse-on-surface": "#eff1f3",
+                        "on-background": "#191c1e",
+                        "error": "#ba1a1a",
+                        "secondary-fixed-dim": "#5bdac9",
+                        "tertiary-fixed": "#e0e0ff",
+                        "on-secondary": "#ffffff",
+                        "tertiary-fixed-dim": "#bfc2ff",
+                        "on-primary-fixed-variant": "#004b74",
+                        "primary-fixed": "#cde5ff",
+                        "surface-container-highest": "#e0e3e5",
+                        "on-secondary-fixed-variant": "#005048",
+                        "error-container": "#ffdad6",
+                        "surface-container-high": "#e6e8ea",
+                        "on-surface-variant": "#404850",
+                        "background": "#f7f9fb",
+                        "primary-container": "#0077b6",
+                        "on-secondary-fixed": "#00201c",
+                        "surface-tint": "#006399",
+                        "on-error": "#ffffff",
+                        "inverse-primary": "#94ccff",
+                        "on-error-container": "#93000a",
+                        "outline-variant": "#bfc7d1",
+                        "surface-container-low": "#f2f4f6",
+                        "secondary-fixed": "#7af7e5",
+                        "secondary": "#006a60",
+                        "on-primary": "#ffffff",
+                        "emerald-clinical": "#006a60",
+                        "stark-white": "#ffffff",
+                        "subtle-border": "#E2E8F0"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "stack-md": "16px",
+                        "gutter": "24px",
+                        "stack-lg": "32px",
+                        "margin-desktop": "40px",
+                        "margin-mobile": "16px",
+                        "base": "8px",
+                        "container-max": "1280px",
+                        "stack-sm": "8px"
+                    },
+                    "fontFamily": {
+                        "label-md": ["Hanken Grotesk"],
+                        "body-md": ["Hanken Grotesk"],
+                        "headline-md": ["Hanken Grotesk"],
+                        "display-lg-mobile": ["Hanken Grotesk"],
+                        "headline-sm": ["Hanken Grotesk"],
+                        "body-lg": ["Hanken Grotesk"],
+                        "display-lg": ["Hanken Grotesk"],
+                        "label-sm": ["Hanken Grotesk"]
+                    },
+                    "fontSize": {
+                        "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "headline-md": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                        "display-lg-mobile": ["36px", {"lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "headline-sm": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "500"}]
+                    },
+                    "animation": {
+                        "pulse-custom": "pulse-custom 2s cubic-bezier(0.4, 0, 0.6, 1) infinite",
+                    },
+                    "keyframes": {
+                        "pulse-custom": {
+                            "0%, 100%": { opacity: 1, transform: "scale(1)" },
+                            "50%": { opacity: .9, transform: "scale(1.03)" },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Hanken Grotesk', sans-serif; background-color: #f7f9fb; color: #191c1e; }
+        .glass-card { background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(12px); border: 1px solid rgba(226, 232, 240, 0.8); }
+        .reveal { opacity: 0; transform: translateY(40px); transition: all 1s cubic-bezier(0.22, 1, 0.36, 1); }
+        .reveal.active { opacity: 1; transform: translateY(0); }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .nav-active { border-bottom: 2px solid #006a60; color: #006a60 !important; }
+        .parallax-bg { transition: transform 0.1s ease-out; will-change: transform; }
+        .card-lift { transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1); }
+        .card-lift:hover { transform: translateY(-8px); }
+        .pulse-btn { animation: pulse-custom 2.5s infinite; }
+        .header-scrolled { background-color: rgba(255, 255, 255, 0.95) !important; backdrop-filter: blur(16px); }
+    </style>
+</head>
+<body class="overflow-x-hidden">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 bg-stark-white/60 dark:bg-primary/60 backdrop-blur-sm border-b border-subtle-border transition-all duration-300" id="main-header">
+<nav class="flex justify-between items-center max-w-[1280px] mx-auto px-margin-desktop py-4">
+<div class="font-headline-sm text-headline-sm font-bold text-primary dark:text-stark-white">Your Clinic</div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-emerald-clinical transition-colors duration-200" href="#services">Services</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-emerald-clinical transition-colors duration-200" href="#technology">Technology</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-emerald-clinical transition-colors duration-200" href="#gallery">Gallery</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-emerald-clinical transition-colors duration-200" href="#specialists">Specialists</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-emerald-clinical transition-colors duration-200" href="#blog">Education</a>
+</div>
+<button class="pulse-btn bg-primary text-stark-white px-6 py-2.5 rounded-lg font-label-md text-label-md active:scale-95 transition-transform duration-150">Book Appointment</button>
+</nav>
+</header>
+<main class="pt-0">
+<!-- Hero Section -->
+<section class="relative min-h-[95vh] flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0 overflow-hidden">
+<img alt="Hero Image" class="parallax-bg w-full h-[120%] object-cover brightness-[0.95] absolute top-[-10%]" id="hero-img" src="https://lh3.googleusercontent.com/aida/ADBb0uj6F2oucJ_69byB6bJxVQcDSDddyCnSjo-22ImblmO8tXk2Z-V6PtPV2SoNnP6Qgy4osscw1f1du5EmQVJ8j02D0UBzJRXnN84el-zLPENkNCbOWPVCrgbmi77JyWdpbM6WQoWOmhKSeUrxNZc427rhyZPkSJMgQIjaxAQcy0iknLnAFkf3TrF5kseemADMbRVA_HWmV106J1JgQBH9m6rZ5Iul0DWUP331WUomVFtCyBMoBtjQKDexlc_p"/>
+<div class="absolute inset-0 bg-gradient-to-r from-stark-white via-stark-white/60 to-transparent"></div>
+</div>
+<div class="relative z-10 max-w-[1280px] mx-auto px-margin-desktop w-full">
+<div class="max-w-2xl reveal">
+<h1 class="font-display-lg text-display-lg text-primary mb-6 leading-[1.1]">Your Trusted Dentists for all <span class="text-secondary">Dental Treatments</span></h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-10 max-w-lg">Experience pain-free dental care powered by advanced laser technology and world-class specialists in a clinical yet warm environment.</p>
+<div class="flex flex-wrap gap-4">
+<button class="pulse-btn bg-primary text-stark-white px-8 py-4 rounded-lg font-label-md text-label-md shadow-lg shadow-primary/10 hover:bg-inverse-surface transition-all">Book Appointment</button>
+<button class="bg-stark-white text-primary border border-primary/20 px-8 py-4 rounded-lg font-label-md text-label-md hover:bg-surface-container transition-all">View Services</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Emergency Support Section -->
+<section class="py-12 bg-error-container/30 reveal">
+<div class="max-w-[1280px] mx-auto px-margin-desktop">
+<div class="flex flex-col md:flex-row items-center justify-between gap-6 p-8 bg-surface-container-lowest rounded-2xl border-2 border-error/20 shadow-xl shadow-error/5">
+<div class="flex items-center gap-6 text-center md:text-left">
+<div class="w-16 h-16 rounded-full bg-error flex items-center justify-center text-stark-white animate-pulse">
+<span class="material-symbols-outlined text-4xl">emergency</span>
+</div>
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">24/7 Dental Emergency Care</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Experiencing acute pain or dental trauma? We are here for you any time of day.</p>
+</div>
+</div>
+<a class="bg-error text-stark-white px-10 py-4 rounded-xl font-headline-sm text-headline-sm flex items-center gap-3 hover:bg-on-error-container transition-colors shadow-lg shadow-error/20" href="tel:+1000000000">
+<span class="material-symbols-outlined">call</span>
+                    Call Now
+                </a>
+</div>
+</div>
+</section>
+<!-- Technology & Achievements -->
+<section class="py-24 bg-surface-container-low reveal" id="technology">
+<div class="max-w-[1280px] mx-auto px-margin-desktop">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+<div class="relative rounded-2xl overflow-hidden aspect-video shadow-xl">
+<img class="w-full h-full object-cover" data-alt="Advanced clinical imaging equipment" src="https://lh3.googleusercontent.com/aida/ADBb0uhh-lqW0gpj8hiDC4-vtA1hBD6-Up8mNLE_-405U-u2xM2nkIPCWiBaXRuOnaIqMariBvI5RhJNJmJahFwSLmShwUW0bmNvpWwfNA1JY1iVA1s6Ig3EERT9naJiSXMYk3ZXzxDAGCyFV6XecD2v_dBPvd49fDNt2TlXffmWxKbgWdpl6Pnr_zig0diStWSkg8vY2bojb-Q9RTVOSCye76Z1dPHsoFcNBqxyORjEMymdryyV8wD713f9csXH"/>
+</div>
+<div>
+<div class="flex items-center gap-2 text-secondary mb-4">
+<span class="material-symbols-outlined">verified</span>
+<span class="font-label-md text-label-md uppercase tracking-wider">Our Standards</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-on-surface mb-6">Pain-Free Technology for Seamless Smile Transformations</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8">We utilize the latest WaterLase technology, allowing for many procedures to be completed without shots or drills. High-precision imaging ensures your journey is transparent and predictable.</p>
+<div class="flex gap-12">
+<div>
+<div class="font-display-lg text-display-lg text-primary">15k+</div>
+<div class="font-label-md text-label-md text-on-surface-variant">Happy Smiles</div>
+</div>
+<div>
+<div class="font-display-lg text-display-lg text-secondary">99%</div>
+<div class="font-label-md text-label-md text-on-surface-variant">Success Rate</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Clinical Gallery (Masonry Section) -->
+<section class="py-24 bg-surface-bright reveal" id="gallery">
+<div class="max-w-[1280px] mx-auto px-margin-desktop">
+<div class="text-center mb-16">
+<h2 class="font-headline-md text-headline-md text-on-surface mb-4">State-of-the-Art Facilities</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xl mx-auto">Explore our world-class clinic designed for your comfort and safety.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 auto-rows-[250px]">
+<div class="md:col-span-2 md:row-span-2 rounded-2xl overflow-hidden group">
+<img alt="Clinic Interior" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida/ADBb0uhh-lqW0gpj8hiDC4-vtA1hBD6-Up8mNLE_-405U-u2xM2nkIPCWiBaXRuOnaIqMariBvI5RhJNJmJahFwSLmShwUW0bmNvpWwfNA1JY1iVA1s6Ig3EERT9naJiSXMYk3ZXzxDAGCyFV6XecD2v_dBPvd49fDNt2TlXffmWxKbgWdpl6Pnr_zig0diStWSkg8vY2bojb-Q9RTVOSCye76Z1dPHsoFcNBqxyORjEMymdryyV8wD713f9csXH"/>
+</div>
+<div class="rounded-2xl overflow-hidden group">
+<img alt="Tech Setup" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 brightness-90" src="https://lh3.googleusercontent.com/aida/ADBb0uhh-lqW0gpj8hiDC4-vtA1hBD6-Up8mNLE_-405U-u2xM2nkIPCWiBaXRuOnaIqMariBvI5RhJNJmJahFwSLmShwUW0bmNvpWwfNA1JY1iVA1s6Ig3EERT9naJiSXMYk3ZXzxDAGCyFV6XecD2v_dBPvd49fDNt2TlXffmWxKbgWdpl6Pnr_zig0diStWSkg8vY2bojb-Q9RTVOSCye76Z1dPHsoFcNBqxyORjEMymdryyV8wD713f9csXH"/>
+</div>
+<div class="md:row-span-2 rounded-2xl overflow-hidden group">
+<img alt="Patient Room" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 saturate-150" src="https://lh3.googleusercontent.com/aida/ADBb0uhh-lqW0gpj8hiDC4-vtA1hBD6-Up8mNLE_-405U-u2xM2nkIPCWiBaXRuOnaIqMariBvI5RhJNJmJahFwSLmShwUW0bmNvpWwfNA1JY1iVA1s6Ig3EERT9naJiSXMYk3ZXzxDAGCyFV6XecD2v_dBPvd49fDNt2TlXffmWxKbgWdpl6Pnr_zig0diStWSkg8vY2bojb-Q9RTVOSCye76Z1dPHsoFcNBqxyORjEMymdryyV8wD713f9csXH"/>
+</div>
+<div class="rounded-2xl overflow-hidden group">
+<img alt="Reception" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 hue-rotate-15" src="https://lh3.googleusercontent.com/aida/ADBb0uhh-lqW0gpj8hiDC4-vtA1hBD6-Up8mNLE_-405U-u2xM2nkIPCWiBaXRuOnaIqMariBvI5RhJNJmJahFwSLmShwUW0bmNvpWwfNA1JY1iVA1s6Ig3EERT9naJiSXMYk3ZXzxDAGCyFV6XecD2v_dBPvd49fDNt2TlXffmWxKbgWdpl6Pnr_zig0diStWSkg8vY2bojb-Q9RTVOSCye76Z1dPHsoFcNBqxyORjEMymdryyV8wD713f9csXH"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Services Section -->
+<section class="py-24 bg-surface-container-lowest reveal" id="services">
+<div class="max-w-[1280px] mx-auto px-margin-desktop">
+<div class="text-center mb-16">
+<h2 class="font-headline-md text-headline-md text-on-surface mb-4">Advanced Dental Solutions</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xl mx-auto">Comprehensive care from routine checkups to complex rehabilitations.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<!-- Clear Aligners -->
+<div class="card-lift bg-stark-white p-8 rounded-xl border border-subtle-border hover:border-primary/30 transition-all group shadow-sm hover:shadow-xl">
+<div class="w-12 h-12 bg-primary-fixed rounded-lg flex items-center justify-center text-primary mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">clinical_notes</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm mb-3">Clear Aligners</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">Invisible braces for a perfectly aligned smile without the metal.</p>
+<a class="text-primary font-label-md text-label-md flex items-center gap-1 group-hover:gap-3 transition-all" href="#">Learn More <span class="material-symbols-outlined text-[18px]">arrow_forward</span></a>
+</div>
+<!-- Dental Implants -->
+<div class="card-lift bg-stark-white p-8 rounded-xl border border-subtle-border hover:border-primary/30 transition-all group shadow-sm hover:shadow-xl">
+<div class="w-12 h-12 bg-secondary-fixed rounded-lg flex items-center justify-center text-secondary mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">skeleton</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm mb-3">Dental Implants</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">Permanent solutions for missing teeth using titanium post technology.</p>
+<a class="text-primary font-label-md text-label-md flex items-center gap-1 group-hover:gap-3 transition-all" href="#">Learn More <span class="material-symbols-outlined text-[18px]">arrow_forward</span></a>
+</div>
+<!-- Smile Makeover -->
+<div class="card-lift bg-stark-white p-8 rounded-xl border border-subtle-border hover:border-primary/30 transition-all group shadow-sm hover:shadow-xl">
+<div class="w-12 h-12 bg-tertiary-fixed rounded-lg flex items-center justify-center text-tertiary mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">sentiment_satisfied</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm mb-3">Smile Makeover</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">Full aesthetic reconstruction for your most confident appearance.</p>
+<a class="text-primary font-label-md text-label-md flex items-center gap-1 group-hover:gap-3 transition-all" href="#">Learn More <span class="material-symbols-outlined text-[18px]">arrow_forward</span></a>
+</div>
+<!-- Root Canal -->
+<div class="card-lift bg-stark-white p-8 rounded-xl border border-subtle-border hover:border-primary/30 transition-all group shadow-sm hover:shadow-xl">
+<div class="w-12 h-12 bg-primary-fixed rounded-lg flex items-center justify-center text-primary mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">healing</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm mb-3">Root Canal</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">Endodontic excellence focusing on tooth preservation and comfort.</p>
+<a class="text-primary font-label-md text-label-md flex items-center gap-1 group-hover:gap-3 transition-all" href="#">Learn More <span class="material-symbols-outlined text-[18px]">arrow_forward</span></a>
+</div>
+</div>
+</div>
+</section>
+<!-- Specialists Section -->
+<section class="py-24 bg-surface-container-low reveal" id="specialists">
+<div class="max-w-[1280px] mx-auto px-margin-desktop">
+<div class="text-center mb-16">
+<h2 class="font-headline-md text-headline-md text-on-surface">Meet Our Specialists</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-4">Led by world-class clinicians dedicated to your smile.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Specialist 1 -->
+<div class="card-lift group cursor-pointer bg-stark-white p-4 rounded-3xl shadow-sm hover:shadow-2xl">
+<div class="relative aspect-[3/4] rounded-2xl overflow-hidden mb-6">
+<img alt="Specialist" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida/ADBb0uhsT1XDWWk6Kmp9YwB1LdKcW2IumTMHBuNdkeQmbHAwfhxNYcQ3EEi5KlUohpARYSKHqWH6OUoRUQUWKedOU_4Lv53PBDAfb60PsjuivLJz4zdJZRmJM5f2TX_iwMJBReN2VHpOmlTTb25ylK26Eu16pVehhpDRita5TrKoJxr2mrcNq-3b2Ufm-D5Co24RxZcTtRZqLAq7cOlct8x9ZpZZUAzMdub3pwqtF3_ITwUA5QXl_duIQXgyBxKe"/>
+</div>
+<div class="px-2 pb-2">
+<h4 class="font-headline-sm text-headline-sm">Dr. Arpan Shah</h4>
+<p class="font-label-md text-label-md text-secondary uppercase tracking-wider">Orthodontist • 12 Yrs Exp</p>
+</div>
+</div>
+<!-- Specialist 2 -->
+<div class="card-lift group cursor-pointer bg-stark-white p-4 rounded-3xl shadow-sm hover:shadow-2xl">
+<div class="relative aspect-[3/4] rounded-2xl overflow-hidden mb-6">
+<img alt="Specialist" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida/ADBb0uhsT1XDWWk6Kmp9YwB1LdKcW2IumTMHBuNdkeQmbHAwfhxNYcQ3EEi5KlUohpARYSKHqWH6OUoRUQUWKedOU_4Lv53PBDAfb60PsjuivLJz4zdJZRmJM5f2TX_iwMJBReN2VHpOmlTTb25ylK26Eu16pVehhpDRita5TrKoJxr2mrcNq-3b2Ufm-D5Co24RxZcTtRZqLAq7cOlct8x9ZpZZUAzMdub3pwqtF3_ITwUA5QXl_duIQXgyBxKe"/>
+</div>
+<div class="px-2 pb-2">
+<h4 class="font-headline-sm text-headline-sm">Dr. Sarah Jensen</h4>
+<p class="font-label-md text-label-md text-secondary uppercase tracking-wider">Oral Surgeon • 15 Yrs Exp</p>
+</div>
+</div>
+<!-- Specialist 3 -->
+<div class="card-lift group cursor-pointer bg-stark-white p-4 rounded-3xl shadow-sm hover:shadow-2xl">
+<div class="relative aspect-[3/4] rounded-2xl overflow-hidden mb-6">
+<img alt="Specialist" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida/ADBb0uhsT1XDWWk6Kmp9YwB1LdKcW2IumTMHBuNdkeQmbHAwfhxNYcQ3EEi5KlUohpARYSKHqWH6OUoRUQUWKedOU_4Lv53PBDAfb60PsjuivLJz4zdJZRmJM5f2TX_iwMJBReN2VHpOmlTTb25ylK26Eu16pVehhpDRita5TrKoJxr2mrcNq-3b2Ufm-D5Co24RxZcTtRZqLAq7cOlct8x9ZpZZUAzMdub3pwqtF3_ITwUA5QXl_duIQXgyBxKe"/>
+</div>
+<div class="px-2 pb-2">
+<h4 class="font-headline-sm text-headline-sm">Dr. Marcus Thorne</h4>
+<p class="font-label-md text-label-md text-secondary uppercase tracking-wider">Cosmetic Dentist • 20 Yrs Exp</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Patient Education/Blog Section -->
+<section class="py-24 bg-surface-bright reveal" id="blog">
+<div class="max-w-[1280px] mx-auto px-margin-desktop">
+<div class="flex justify-between items-end mb-16 gap-4">
+<div>
+<h2 class="font-headline-md text-headline-md text-on-surface mb-2">Patient Education</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Stay informed about your oral health with expert insights.</p>
+</div>
+<a class="text-primary font-label-md hover:underline" href="#">View All Articles</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Blog 1 -->
+<article class="card-lift bg-stark-white rounded-2xl overflow-hidden border border-subtle-border shadow-sm group">
+<div class="aspect-video overflow-hidden">
+<img alt="Tips" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida/ADBb0uhh-lqW0gpj8hiDC4-vtA1hBD6-Up8mNLE_-405U-u2xM2nkIPCWiBaXRuOnaIqMariBvI5RhJNJmJahFwSLmShwUW0bmNvpWwfNA1JY1iVA1s6Ig3EERT9naJiSXMYk3ZXzxDAGCyFV6XecD2v_dBPvd49fDNt2TlXffmWxKbgWdpl6Pnr_zig0diStWSkg8vY2bojb-Q9RTVOSCye76Z1dPHsoFcNBqxyORjEMymdryyV8wD713f9csXH"/>
+</div>
+<div class="p-8">
+<span class="text-secondary font-label-sm uppercase tracking-widest">Prevention</span>
+<h3 class="font-headline-sm text-headline-sm mt-2 mb-4">Oral Health Tips for a Brighter Smile</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">Daily habits and minor changes that can prevent major dental issues later in life.</p>
+<a class="flex items-center gap-2 text-primary font-label-md" href="#">Read Article <span class="material-symbols-outlined text-sm">arrow_outward</span></a>
+</div>
+</article>
+<!-- Blog 2 -->
+<article class="card-lift bg-stark-white rounded-2xl overflow-hidden border border-subtle-border shadow-sm group">
+<div class="aspect-video overflow-hidden">
+<img alt="Diagnostics" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida/ADBb0uhh-lqW0gpj8hiDC4-vtA1hBD6-Up8mNLE_-405U-u2xM2nkIPCWiBaXRuOnaIqMariBvI5RhJNJmJahFwSLmShwUW0bmNvpWwfNA1JY1iVA1s6Ig3EERT9naJiSXMYk3ZXzxDAGCyFV6XecD2v_dBPvd49fDNt2TlXffmWxKbgWdpl6Pnr_zig0diStWSkg8vY2bojb-Q9RTVOSCye76Z1dPHsoFcNBqxyORjEMymdryyV8wD713f9csXH"/>
+</div>
+<div class="p-8">
+<span class="text-primary font-label-sm uppercase tracking-widest">Technology</span>
+<h3 class="font-headline-sm text-headline-sm mt-2 mb-4">Advanced Diagnostics: What to Expect</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">How our AI-powered imaging provides the most accurate assessment of your health.</p>
+<a class="flex items-center gap-2 text-primary font-label-md" href="#">Read Article <span class="material-symbols-outlined text-sm">arrow_outward</span></a>
+</div>
+</article>
+<!-- Blog 3 -->
+<article class="card-lift bg-stark-white rounded-2xl overflow-hidden border border-subtle-border shadow-sm group">
+<div class="aspect-video overflow-hidden">
+<img alt="Care" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida/ADBb0uhh-lqW0gpj8hiDC4-vtA1hBD6-Up8mNLE_-405U-u2xM2nkIPCWiBaXRuOnaIqMariBvI5RhJNJmJahFwSLmShwUW0bmNvpWwfNA1JY1iVA1s6Ig3EERT9naJiSXMYk3ZXzxDAGCyFV6XecD2v_dBPvd49fDNt2TlXffmWxKbgWdpl6Pnr_zig0diStWSkg8vY2bojb-Q9RTVOSCye76Z1dPHsoFcNBqxyORjEMymdryyV8wD713f9csXH"/>
+</div>
+<div class="p-8">
+<span class="text-tertiary font-label-sm uppercase tracking-widest">Maintenance</span>
+<h3 class="font-headline-sm text-headline-sm mt-2 mb-4">Preventative Care: Your Best Investment</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">Why regular checkups are the secret to maintaining oral health and saving costs.</p>
+<a class="flex items-center gap-2 text-primary font-label-md" href="#">Read Article <span class="material-symbols-outlined text-sm">arrow_outward</span></a>
+</div>
+</article>
+</div>
+</div>
+</section>
+<!-- Why Section -->
+<section class="py-24 bg-surface-container-low reveal">
+<div class="max-w-[1280px] mx-auto px-margin-desktop">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-8">
+<div class="max-w-xl">
+<h2 class="font-headline-md text-headline-md text-on-surface mb-4">Why Thousands Choose Your Clinic</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">We are redefining the standard of oral healthcare through three core pillars.</p>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<div class="p-8 bg-surface-container-high rounded-2xl card-lift">
+<span class="material-symbols-outlined text-primary text-4xl mb-6">workspace_premium</span>
+<h3 class="font-headline-sm text-headline-sm mb-4">World-class Specialists</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Our team consists of IVY-league trained specialists with decades of combined clinical experience.</p>
+</div>
+<div class="p-8 bg-surface-container-high rounded-2xl card-lift">
+<span class="material-symbols-outlined text-secondary text-4xl mb-6">receipt_long</span>
+<h3 class="font-headline-sm text-headline-sm mb-4">Transparent Pricing</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">No hidden costs. Detailed treatment breakdowns and affordable financing options for every budget.</p>
+</div>
+<div class="p-8 bg-surface-container-high rounded-2xl card-lift">
+<span class="material-symbols-outlined text-primary text-4xl mb-6">flash_on</span>
+<h3 class="font-headline-sm text-headline-sm mb-4">Laser Technology</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Minimized bleeding and faster recovery times with state-of-the-art laser dental equipment.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Booking Section (Glassmorphism) -->
+<section class="py-24 relative reveal" id="booking">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover brightness-[0.4] grayscale-[0.5]" data-alt="Close-up of clinical tools" src="https://lh3.googleusercontent.com/aida/ADBb0uhh-lqW0gpj8hiDC4-vtA1hBD6-Up8mNLE_-405U-u2xM2nkIPCWiBaXRuOnaIqMariBvI5RhJNJmJahFwSLmShwUW0bmNvpWwfNA1JY1iVA1s6Ig3EERT9naJiSXMYk3ZXzxDAGCyFV6XecD2v_dBPvd49fDNt2TlXffmWxKbgWdpl6Pnr_zig0diStWSkg8vY2bojb-Q9RTVOSCye76Z1dPHsoFcNBqxyORjEMymdryyV8wD713f9csXH"/>
+</div>
+<div class="relative z-10 max-w-[1280px] mx-auto px-margin-desktop">
+<div class="max-w-4xl mx-auto glass-card p-12 rounded-3xl">
+<div class="text-center mb-10">
+<h2 class="font-headline-md text-headline-md text-on-surface mb-2">Book Your Consultation</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Take the first step towards your perfect smile today.</p>
+</div>
+<form class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<div class="space-y-6">
+<div>
+<label class="font-label-md text-label-md block mb-2 text-on-surface">Full Name</label>
+<input class="w-full px-4 py-3 rounded-lg border border-outline-variant focus:ring-2 focus:ring-primary focus:border-primary outline-none transition-all" placeholder="John Doe" type="text"/>
+</div>
+<div>
+<label class="font-label-md text-label-md block mb-2 text-on-surface">Phone Number</label>
+<input class="w-full px-4 py-3 rounded-lg border border-outline-variant focus:ring-2 focus:ring-primary focus:border-primary outline-none transition-all" placeholder="+1 (555) 000-0000" type="tel"/>
+</div>
+</div>
+<div class="space-y-6">
+<div>
+<label class="font-label-md text-label-md block mb-2 text-on-surface">Interested Treatment</label>
+<select class="w-full px-4 py-3 rounded-lg border border-outline-variant focus:ring-2 focus:ring-primary focus:border-primary outline-none transition-all bg-white">
+<option>Clear Aligners</option>
+<option>Dental Implants</option>
+<option>General Checkup</option>
+<option>Other Services</option>
+</select>
+</div>
+<div>
+<label class="font-label-md text-label-md block mb-2 text-on-surface">Preferred Date</label>
+<input class="w-full px-4 py-3 rounded-lg border border-outline-variant focus:ring-2 focus:ring-primary focus:border-primary outline-none transition-all" type="date"/>
+</div>
+</div>
+<div class="md:col-span-2 mt-4">
+<button class="pulse-btn w-full bg-primary text-stark-white font-headline-sm py-4 rounded-xl hover:bg-inverse-surface transition-all active:scale-[0.98]">Confirm Booking</button>
+</div>
+</form>
+</div>
+</div>
+</section>
+<!-- Reviews -->
+<section class="py-24 bg-surface-bright reveal" id="reviews">
+<div class="max-w-[1280px] mx-auto px-margin-desktop">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-24">
+<div>
+<h2 class="font-headline-md text-headline-md mb-8">Patient Stories</h2>
+<div class="space-y-8">
+<div class="card-lift bg-stark-white p-8 rounded-2xl border border-subtle-border shadow-sm">
+<div class="flex gap-1 text-secondary-container mb-4">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md italic mb-6">"The laser treatment was unbelievable. I didn't feel a thing, and the clinic felt more like a spa than a dentist's office. Truly a game changer for my anxiety."</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-surface-container overflow-hidden">
+<img alt="Patient" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ADBb0uj6F2oucJ_69byB6bJxVQcDSDddyCnSjo-22ImblmO8tXk2Z-V6PtPV2SoNnP6Qgy4osscw1f1du5EmQVJ8j02D0UBzJRXnN84el-zLPENkNCbOWPVCrgbmi77JyWdpbM6WQoWOmhKSeUrxNZc427rhyZPkSJMgQIjaxAQcy0iknLnAFkf3TrF5kseemADMbRVA_HWmV106J1JgQBH9m6rZ5Iul0DWUP331WUomVFtCyBMoBtjQKDexlc_p"/>
+</div>
+<div>
+<div class="font-label-md text-label-md">Samantha Reed</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant">Smile Makeover Patient</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div>
+<h2 class="font-headline-md text-headline-md mb-8">Common Questions</h2>
+<div class="space-y-4">
+<details class="group border-b border-outline-variant pb-4" open="">
+<summary class="font-label-md text-label-md list-none flex justify-between items-center cursor-pointer">
+                                Is laser dentistry really painless?
+                                <span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<p class="font-body-md text-body-md text-on-surface-variant mt-4">WaterLase combines laser energy with a spray of water to cut through tissue without heat or pressure, often eliminating the need for local anesthesia.</p>
+</details>
+<details class="group border-b border-outline-variant pb-4">
+<summary class="font-label-md text-label-md list-none flex justify-between items-center cursor-pointer">
+                                Do you accept insurance?
+                                <span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<p class="font-body-md text-body-md text-on-surface-variant mt-4">Yes, we work with most major PPO insurance providers. Our financial coordinators can help you maximize your benefits.</p>
+</details>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-primary dark:bg-tertiary-container w-full reveal">
+<div class="max-w-[1280px] mx-auto px-margin-desktop py-16 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter text-stark-white">
+<div class="space-y-6">
+<div class="font-headline-sm text-headline-sm font-bold">Your Clinic</div>
+<p class="font-body-sm text-body-sm text-on-primary-container opacity-80">Pioneering clinical transparency and pain-free dentistry for the modern patient.</p>
+</div>
+<div class="space-y-6">
+<div class="font-label-md text-label-md uppercase tracking-widest">Our Practice</div>
+<div class="flex flex-col gap-3">
+<a class="font-body-sm text-body-sm hover:text-secondary-fixed transition-colors" href="#">Services</a>
+<a class="font-body-sm text-body-sm hover:text-secondary-fixed transition-colors" href="#">Our Specialists</a>
+<a class="font-body-sm text-body-sm hover:text-secondary-fixed transition-colors" href="#">Technology</a>
+<a class="font-body-sm text-body-sm hover:text-secondary-fixed transition-colors" href="#">Book Online</a>
+</div>
+</div>
+<div class="space-y-6">
+<div class="font-label-md text-label-md uppercase tracking-widest">Support</div>
+<div class="flex flex-col gap-3">
+<a class="font-body-sm text-body-sm hover:text-secondary-fixed transition-colors" href="#">Privacy Policy</a>
+<a class="font-body-sm text-body-sm hover:text-secondary-fixed transition-colors" href="#">Terms of Service</a>
+<a class="font-body-sm text-body-sm hover:text-secondary-fixed transition-colors" href="#">Patient Rights</a>
+</div>
+</div>
+<div class="space-y-6">
+<div class="font-label-md text-label-md uppercase tracking-widest">Newsletter</div>
+<div class="flex gap-2">
+<input class="bg-primary-container border-none text-stark-white placeholder:text-on-primary-container/50 rounded-lg flex-1 font-body-sm text-body-sm px-4" placeholder="Email Address" type="email"/>
+<button class="bg-secondary-fixed text-on-secondary-fixed px-4 py-2 rounded-lg flex items-center justify-center"><span class="material-symbols-outlined">send</span></button>
+</div>
+</div>
+</div>
+<div class="max-w-[1280px] mx-auto px-margin-desktop py-8 border-t border-primary-container/30">
+<p class="font-body-sm text-body-sm text-on-primary-container opacity-60">© 2024 Your Clinic. Excellence in clinical dentistry.</p>
+</div>
+</footer>
+<script>
+    // Scroll Reveal Animation with enhanced slide up
+    function reveal() {
+        var reveals = document.querySelectorAll(".reveal");
+        for (var i = 0; i < reveals.length; i++) {
+            var windowHeight = window.innerHeight;
+            var elementTop = reveals[i].getBoundingClientRect().top;
+            var elementVisible = 100;
+            if (elementTop < windowHeight - elementVisible) {
+                reveals[i].classList.add("active");
+            }
+        }
+    }
+    window.addEventListener("scroll", reveal);
+    reveal();
+
+    // Parallax effect for Hero Image
+    window.addEventListener('scroll', function() {
+        const heroImg = document.getElementById('hero-img');
+        const scrolled = window.pageYOffset;
+        heroImg.style.transform = `translateY(${scrolled * 0.4}px)`;
+    });
+
+    // Sticky Header backdrop blur and color transition
+    window.addEventListener('scroll', function() {
+        const header = document.getElementById('main-header');
+        if (window.scrollY > 20) {
+            header.classList.add('header-scrolled', 'shadow-md');
+        } else {
+            header.classList.remove('header-scrolled', 'shadow-md');
+        }
+    });
+</script>
+</body></html>
